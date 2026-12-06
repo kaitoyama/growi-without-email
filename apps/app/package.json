@@ -247,7 +247,7 @@
     "usehooks-ts": "^2.6.0",
     "uuid": "^11.0.3",
     "validator": "^13.7.0",
-    "ws": "^8.17.1",
+    "ws": "^8.23.0",
     "xss": "^1.0.15",
     "y-mongodb-provider": "^0.2.0",
     "y-socket.io": "^1.1.3",
